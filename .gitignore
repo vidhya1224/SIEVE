@@ -1,3 +1,4 @@
+.git-guide.ps1# Ignore the .git-guide.ps1 file itself
 # Data — never commit (hundreds of MB)
 ingestion/data/
 backend/data/
