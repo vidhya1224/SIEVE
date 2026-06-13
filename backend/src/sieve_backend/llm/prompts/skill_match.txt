@@ -1,0 +1,7 @@
+Given the JD's must-have and nice-to-have skills, classify each of this candidate's top 10 skills.
+
+Output VALID JSON only: {"<skill>": "matches_must_have" | "matches_nice_to_have" | "other"}
+
+JD must-haves: {must_have_skills}
+JD nice-to-haves: {nice_to_have_skills}
+Candidate skills: {candidate_skills}

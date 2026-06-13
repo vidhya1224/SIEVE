@@ -1,0 +1,13 @@
+Senior Software Engineer · YC seed fintech
+
+5-person team building a developer-first payments platform. Series-pre-seed via YC. Looking for an engineer who can own backend services from API design through deployment.
+
+Must-haves:
+* 5+ years building production backend systems
+* Strong with Python or Go
+* Comfortable with PostgreSQL, Redis, queue-based architectures
+* Has shipped APIs that other developers consume
+
+Nice to have: payments domain experience, fintech compliance familiarity, prior startup founding engineer experience.
+
+Remote. Equity-heavy.

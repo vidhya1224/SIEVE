@@ -1,0 +1,1 @@
+"""GitHub-based candidate ingestion."""

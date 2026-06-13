@@ -1,0 +1,21 @@
+You are decomposing a job description into structured constraints for a candidate ranking system. Output VALID JSON only — no prose, no markdown fences.
+
+JD:
+{jd_text}
+
+Output schema:
+{
+  "role": "AI Engineer" | "SDE" | "Other",
+  "seniority": "junior" | "mid" | "senior" | "staff" | "principal",
+  "years_required_min": <int>,
+  "years_required_max": <int or null>,
+  "archetype": "yc_seed_founding_eng" | "yc_seed_early_eng" | "series_a" | "growth_stage" | "enterprise",
+  "domain": "developer_tools" | "fintech" | "ai_infrastructure" | "consumer" | "other",
+  "must_have_skills": [{"skill": "Python", "years_min": 3, "specificity": "exact" | "broad"}],
+  "nice_to_have_skills": [{"skill": "vLLM"}],
+  "deal_breakers": ["no public coding history" | ...],
+  "company_stage": "yc_seed" | ...,
+  "remote": true | false | "hybrid",
+  "location_constraints": ["US", "EU"] | null,
+  "summary": "<one sentence>"
+}

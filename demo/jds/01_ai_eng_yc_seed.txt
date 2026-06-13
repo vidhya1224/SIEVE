@@ -1,0 +1,13 @@
+AI Engineer · Stealth (YC W25)
+
+We're a 4-person team building agentic workflows for developer tooling. Looking for an early engineer who can own LLM features end-to-end — from prompt design to retrieval to evals.
+
+Must-haves:
+* 3+ yrs Python, comfortable in a fast-shipping environment
+* Hands-on with LangChain, DSPy, or LlamaIndex
+* Has built and deployed RAG pipelines in production
+* Comfortable with vector DBs (Qdrant, Pinecone, pgvector)
+
+Nice to have: vLLM, agent eval frameworks, prior YC or seed-stage experience.
+
+Remote (US/EU). Equity-heavy.

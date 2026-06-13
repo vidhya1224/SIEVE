@@ -1,0 +1,11 @@
+Generate one sentence (maximum 30 words) explaining why this candidate fits this role.
+
+Cite specific evidence (project names, contribution counts, prior employers).
+Tone: confident, concrete, no fluff. No "would be a great fit" filler.
+
+JD summary: {jd_summary}
+
+Candidate summary:
+{candidate_summary}
+
+Output the sentence only, no preamble.

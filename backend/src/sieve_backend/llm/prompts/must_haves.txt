@@ -1,0 +1,8 @@
+Looking at this candidate's evidence against the JD's must-haves, summarize in one short phrase:
+
+Examples: "covers all", "covers all · 1 partial", "covers 3 of 4", "covers 2 of 4 · 1 missing"
+
+JD must-haves: {must_have_skills}
+Candidate evidence: {evidence_per_must_have}
+
+Output the phrase only.

@@ -1,0 +1,13 @@
+{
+  "$comment": "Ground-truth top-5 candidates per demo JD. Populated by the demo owner during Week 2-3 after the candidate index is built. Used by eval/ground_truth.py.",
+  "01_ai_eng_yc_seed": {
+    "top_5_handles": [],
+    "bottom_20_handles": [],
+    "notes": "TODO: populate after corpus is indexed"
+  },
+  "02_sde_yc_seed": {
+    "top_5_handles": [],
+    "bottom_20_handles": [],
+    "notes": "TODO: populate after corpus is indexed"
+  }
+}

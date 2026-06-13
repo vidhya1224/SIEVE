@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sieve.local/schemas/candidate.json",
+  "$schema_version": "0.1.0",
+  "title": "Candidate Fingerprint",
+  "description": "The canonical candidate representation. Written by ingestion, read by backend, rendered by frontend.",
+  "type": "object",
+  "required": ["candidate_id", "identity", "source"],
+  "properties": {
+    "candidate_id": {
+      "type": "string",
+      "description": "Format: <source>_<handle> (e.g. gh_sk_builds, hn_alice_dev)"
+    },
+    "identity": {
+      "type": "object",
+      "required": ["handle"],
+      "properties": {
+        "handle": { "type": "string" },
+        "name": { "type": ["string", "null"] },
+        "location": {
+          "type": "object",
+          "properties": {
+            "city": { "type": ["string", "null"] },
+            "country": { "type": ["string", "null"] }
+          }
+        },
+        "years_experience": { "type": "integer", "minimum": 0 },
+        "open_to_work": { "type": "boolean" },
+        "remote_ok": { "type": "boolean" },
+        "contact": {
+          "type": "object",
+          "properties": {
+            "email": { "type": ["string", "null"] },
+            "github": { "type": ["string", "null"] },
+            "personal_site": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "current_role": {
+      "type": "object",
+      "properties": {
+        "role": { "type": ["string", "null"] },
+        "company": { "type": ["string", "null"] },
+        "company_stage": { "type": ["string", "null"] },
+        "company_size_estimate": { "type": ["integer", "null"] },
+        "since": { "type": ["string", "null"] }
+      }
+    },
+    "career": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["role", "company", "start"],
+        "properties": {
+          "role": { "type": "string" },
+          "company": { "type": "string" },
+          "stage": { "type": ["string", "null"] },
+          "size": { "type": ["integer", "null"] },
+          "start": { "type": "string" },
+          "end": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["degree", "institution"],
+        "properties": {
+          "degree": { "type": "string" },
+          "institution": { "type": "string" },
+          "start": { "type": ["integer", "null"] },
+          "end": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "code_signal": {
+      "type": "object",
+      "properties": {
+        "total_commits_12mo": { "type": "integer" },
+        "commit_growth_yoy": { "type": "number" },
+        "last_commit_days_ago": { "type": ["integer", "null"] },
+        "monthly_commits": {
+          "type": "array",
+          "items": { "type": "integer" }
+        },
+        "languages": {
+          "type": "object",
+          "additionalProperties": { "type": "number" }
+        },
+        "total_stars_received": { "type": "integer" },
+        "star_growth_yoy": { "type": "number" }
+      }
+    },
+    "repos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "stars"],
+        "properties": {
+          "name": { "type": "string" },
+          "stars": { "type": "integer" },
+          "language": { "type": ["string", "null"] },
+          "contributors": { "type": "integer" },
+          "is_pinned": { "type": "boolean" },
+          "last_commit_days_ago": { "type": ["integer", "null"] },
+          "description": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "years": { "type": "number" },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "writing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "title"],
+        "properties": {
+          "type": { "enum": ["blog", "talk", "pr", "issue", "hn_post"] },
+          "title": { "type": "string" },
+          "url": { "type": ["string", "null"] },
+          "date": { "type": ["string", "null"] },
+          "engagement": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "source": { "enum": ["github", "hn", "github+hn"] }
+  }
+}

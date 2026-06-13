@@ -1,0 +1,11 @@
+# Default: JD reviews everything (catches anything not covered by specific rules)
+*                                            @JeyadeepakUR
+
+# Data domain — Dhanarajan reviews ingestion and eval work
+/ingestion/                                  @Dhanarajan18 @JeyadeepakUR
+/demo/jds/                                   @Dhanarajan18 @JeyadeepakUR
+/demo/expected_top_candidates.json           @Dhanarajan18 @JeyadeepakUR
+/demo/eval/                                  @Dhanarajan18 @JeyadeepakUR
+
+# Content domain — Vidhya reviews slides + copy
+/demo/slides/                                @vidhya1224 @JeyadeepakUR

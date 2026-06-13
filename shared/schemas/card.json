@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sieve.local/schemas/card.json",
+  "$schema_version": "0.1.0",
+  "title": "Card",
+  "description": "Pre-generated swipe card. Written by backend, read by frontend.",
+  "type": "object",
+  "required": [
+    "candidate_id", "rank", "fit_score",
+    "tech_depth_score", "role_level_score", "trajectory_score",
+    "shipping_score", "stage_fit_score", "retention_risk_score",
+    "why_this_fits", "skills_matched", "skills_other", "must_haves_summary"
+  ],
+  "properties": {
+    "candidate_id": { "type": "string" },
+    "rank": { "type": "integer", "minimum": 1, "maximum": 30 },
+    "fit_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "tech_depth_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "role_level_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "trajectory_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "shipping_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "stage_fit_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "retention_risk_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "why_this_fits": { "type": "string", "maxLength": 200 },
+    "skills_matched": { "type": "array", "items": { "type": "string" } },
+    "skills_other": { "type": "array", "items": { "type": "string" } },
+    "must_haves_summary": { "type": "string" },
+    "signature_project_id": { "type": ["string", "null"] }
+  }
+}

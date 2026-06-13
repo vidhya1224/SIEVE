@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sieve.local/schemas/jd_parsed.json",
+  "$schema_version": "0.1.0",
+  "title": "Parsed JD",
+  "description": "Structured decomposition of a JD by the LLM JD parser.",
+  "type": "object",
+  "required": ["role", "seniority", "archetype", "domain", "must_have_skills", "summary"],
+  "properties": {
+    "role": { "enum": ["AI Engineer", "SDE", "Other"] },
+    "seniority": { "enum": ["junior", "mid", "senior", "staff", "principal"] },
+    "years_required_min": { "type": "integer", "minimum": 0 },
+    "years_required_max": { "type": ["integer", "null"] },
+    "archetype": {
+      "enum": [
+        "yc_seed_founding_eng",
+        "yc_seed_early_eng",
+        "series_a",
+        "growth_stage",
+        "enterprise"
+      ]
+    },
+    "domain": {
+      "enum": ["developer_tools", "fintech", "ai_infrastructure", "consumer", "other"]
+    },
+    "must_have_skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["skill"],
+        "properties": {
+          "skill": { "type": "string" },
+          "years_min": { "type": "integer" },
+          "specificity": { "enum": ["exact", "broad"] }
+        }
+      }
+    },
+    "nice_to_have_skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["skill"],
+        "properties": {
+          "skill": { "type": "string" }
+        }
+      }
+    },
+    "deal_breakers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "company_stage": { "type": "string" },
+    "remote": { "type": ["boolean", "string"] },
+    "location_constraints": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    },
+    "summary": { "type": "string" }
+  }
+}
